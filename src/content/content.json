@@ -1,0 +1,662 @@
+{
+  "site": {
+    "name": "Taiwo Ariyo",
+    "role": "Product designer",
+    "email": "taiwoariyo123@gmail.com",
+    "cal": "https://cal.com/na-taiwo",
+    "x": "https://x.com/na_taiwo",
+    "linkedin": "https://www.linkedin.com/in/taiwo-ariyo",
+    "availability": "Available for new projects"
+  },
+  "home": {
+    "intro": [
+      "I design and build products for startups, from the first screens to the design system they ship on, and the code too when that’s faster.",
+      "Lately that’s been <a href=\"/work/tokencraft\">TokenCraft</a>, a design system builder I made end to end, and a redesign of <a href=\"/work/ferno\">Ferno</a>’s analytics app. Before that, <a href=\"/work/turva\">Turva</a>, and <a href=\"/work/ease\">Ease</a> for Light Inc."
+    ],
+    "ctaPrimary": "Book a 30 min call",
+    "ctaSecondary": "Email me",
+    "labels": {
+      "work": "Selected work",
+      "shots": "Shots",
+      "explorations": "Explorations",
+      "process": "How working together goes",
+      "also": "Also"
+    },
+    "steps": [
+      {
+        "title": "A 30 minute call",
+        "body": "What you’re building, where it’s stuck, and whether I’m the right person for it."
+      },
+      {
+        "title": "A first direction, fast",
+        "body": "A clear scope, then early screens so we argue about real things, not documents."
+      },
+      {
+        "title": "Design, and build if you need it",
+        "body": "Progress you can see every week, in Figma or as a working prototype."
+      }
+    ],
+    "processLink": "The full process"
+  },
+  "process": {
+    "title": "Process",
+    "subtitle": "From first call to handoff",
+    "steps": [
+      {
+        "title": "A 30 minute call",
+        "body": "We talk about what you're building, who it's for, where it's stuck, and what done looks like. If I'm not the right person, I'll say so."
+      },
+      {
+        "title": "Scope and a first direction",
+        "body": "I write up what I'll deliver and by when. Then I go wide quickly and come back with a first direction on real screens, so we're reacting to something concrete rather than a document."
+      },
+      {
+        "title": "Design, in the open",
+        "body": "You see progress every week, in Figma or as a working prototype. Anything that moves, like charts, transitions or empty states, I'll prototype in code, because that's where it either works or doesn't."
+      },
+      {
+        "title": "Handoff that holds up",
+        "body": "Your team gets organised files, a design system as real tokens they can use in Figma and code, and prototypes for the tricky interactions. If it helps, I'll build the front end myself."
+      }
+    ],
+    "note": "Confirm the details: how often you check in, typical length of a project, and whether you take build work."
+  },
+  "about": {
+    "body": "I’m Taiwo, a product designer who also builds. I like taking a product from a rough idea to something people can actually use, and I care most about the parts people don’t notice until they’re wrong: empty states, loading, the moment numbers change.",
+    "note": "This is yours to write. What do you care about outside work? Sports, music, films, where you're based? A few honest lines beat a polished bio.",
+    "stickers": [
+      {
+        "label": "Figma",
+        "x": 8,
+        "y": 14,
+        "r": -6
+      },
+      {
+        "label": "Framer",
+        "x": 34,
+        "y": 8,
+        "r": 4
+      },
+      {
+        "label": "Claude Code",
+        "x": 62,
+        "y": 16,
+        "r": -3
+      },
+      {
+        "label": "TokenCraft",
+        "x": 14,
+        "y": 48,
+        "r": 5
+      },
+      {
+        "label": "Liveline",
+        "x": 46,
+        "y": 42,
+        "r": -7
+      },
+      {
+        "label": "Motion",
+        "x": 72,
+        "y": 52,
+        "r": 6
+      },
+      {
+        "label": "Inter",
+        "x": 26,
+        "y": 76,
+        "r": -4
+      },
+      {
+        "label": "Next.js",
+        "x": 58,
+        "y": 78,
+        "r": 3
+      }
+    ],
+    "pileCaption": "drag them around",
+    "pileNote": "Replace the pile with your own objects (photos with transparent backgrounds), and add 'watching' / 'listening' rows if you like.",
+    "outro": "Want to work together? <a href=\"https://cal.com/na-taiwo\">Book a call</a> or <a href=\"mailto:taiwoariyo123@gmail.com\">email me</a>."
+  },
+  "projects": [
+    {
+      "slug": "tokencraft",
+      "name": "TokenCraft",
+      "oneLiner": "A design system builder. Pick colours, type, spacing and corners, watch a real website and dashboard change, then send it to Claude, Figma or code.",
+      "year": "2026",
+      "client": "My own product",
+      "role": "Solo, end to end: product, design, front end, back end",
+      "link": {
+        "label": "tokencrafter.vercel.app",
+        "href": "https://tokencrafter.vercel.app"
+      },
+      "status": "Live, early",
+      "ready": true,
+      "cover": {
+        "src": "/media/tokencraft-landing.png",
+        "alt": "TokenCraft landing page with a live dashboard preview"
+      },
+      "body": [
+        {
+          "id": "b1",
+          "type": "h",
+          "text": "Problem"
+        },
+        {
+          "id": "b2",
+          "type": "p",
+          "html": "Every new project starts with the same foundation: colours, a type scale, spacing, corners. I'd set it up in Figma, set it up again in code, and then explain it a third time to whatever AI tool I was building with. Three copies of one decision, drifting apart from day one."
+        },
+        {
+          "id": "b3",
+          "type": "todo",
+          "text": "Swap in the real moment this started. Which project made you go 'never again'?"
+        },
+        {
+          "id": "b4",
+          "type": "p",
+          "html": "TokenCraft keeps one system per project and sends it everywhere it needs to go."
+        },
+        {
+          "id": "b5",
+          "type": "h",
+          "text": "My role"
+        },
+        {
+          "id": "b6",
+          "type": "p",
+          "html": "All of it. The product and the design, the token engine, the Next.js app, the Figma plugin, the Claude connector, and accounts with sync."
+        },
+        {
+          "id": "b7",
+          "type": "live",
+          "url": "https://tokencrafter.vercel.app",
+          "caption": "The real thing. Hit Randomize and the whole preview restyles itself."
+        },
+        {
+          "id": "b8",
+          "type": "h",
+          "text": "The preview is the product"
+        },
+        {
+          "id": "b9",
+          "type": "p",
+          "html": "Most token tools show you swatches. Swatches don't tell you whether a system works. So every change lands on a real marketing site and a real dashboard, straight away."
+        },
+        {
+          "id": "ba",
+          "type": "p",
+          "html": "At first those templates were drawn at fixed widths and scaled down to fit. It looked fine and lied about everything that matters: you never saw a heading wrap or a card stack. Now they reflow like real pages, so what you see at a phone width is what you'd ship at a phone width."
+        },
+        {
+          "id": "bb",
+          "type": "h",
+          "text": "One connector, not one file per system"
+        },
+        {
+          "id": "bc",
+          "type": "p",
+          "html": "The obvious way to get a system into Claude was a Skill per system. Ten projects, ten near-identical Skills taking up space. Instead TokenCraft runs one connector that lists every system you have, and Claude asks for the one it needs. The Skill export is still there as a fallback."
+        },
+        {
+          "id": "bd",
+          "type": "h",
+          "text": "No blank page"
+        },
+        {
+          "id": "be",
+          "type": "p",
+          "html": "A new system opens on a grey skeleton of a dashboard. Each answer in the guided setup brings a part of it to life, so by the last question you're already looking at your system rather than a form. If you'd rather not answer anything, there are eight starting moods, or you can pull a system out of an existing website or a screenshot."
+        },
+        {
+          "id": "bf",
+          "type": "todo",
+          "text": "Record a 6–10s screen capture of the guided setup (skeleton → coloured dashboard) and drop it in public/media/tokencraft-onboarding.mp4."
+        },
+        {
+          "id": "bg",
+          "type": "h",
+          "text": "Details"
+        },
+        {
+          "id": "bh",
+          "type": "list",
+          "html": "<ul><li>Contrast checks on every colour pair, with a one-click fix that finds the nearest colour that passes.</li><li>Concentric corners everywhere: an outer radius is always the inner radius plus the padding.</li><li>Share links need no server. The whole system is compressed into the link itself, about 600 characters.</li><li>Dark mode, shadows, motion tokens and multiple brands per system, all exported to CSS, Tailwind, Figma variables and shadcn/ui.</li></ul>"
+        },
+        {
+          "id": "bi",
+          "type": "h",
+          "text": "Where it stands"
+        },
+        {
+          "id": "bj",
+          "type": "p",
+          "html": "TokenCraft is live with accounts and sync. There are no usage numbers worth showing yet, and I'd rather say that than dress it up. Next is a hosted Claude connector, so it works in claude.ai without running anything locally."
+        }
+      ]
+    },
+    {
+      "slug": "ferno",
+      "name": "Ferno",
+      "oneLiner": "A redesign of Ferno's product analytics app, from the core screens in Figma to a working coded prototype the team builds from.",
+      "year": "2026",
+      "client": "Ferno",
+      "role": "Product design, design system, coded prototype",
+      "link": {
+        "label": "ferno-env.vercel.app",
+        "href": "https://ferno-env.vercel.app"
+      },
+      "status": "Prototype live, shared with the team",
+      "ready": true,
+      "cover": {
+        "src": "/media/ferno-overview.png",
+        "alt": "Ferno overview dashboard with metrics, stacked bars and a conversion funnel"
+      },
+      "body": [
+        {
+          "id": "bk",
+          "type": "h",
+          "text": "Problem"
+        },
+        {
+          "id": "bl",
+          "type": "p",
+          "html": "Ferno tells product teams what changed in their numbers and why. The data underneath was solid, but the app kept saying small things that made you doubt it: a change of +38,300% on a tiny baseline, device shares that added up to more than 100%, a raw billing error where a report should be."
+        },
+        {
+          "id": "bm",
+          "type": "p",
+          "html": "An analytics product lives or dies on trust. Every one of those moments costs some."
+        },
+        {
+          "id": "bn",
+          "type": "todo",
+          "text": "Check with Ferno that they're happy for these specific issues to be public."
+        },
+        {
+          "id": "bo",
+          "type": "h",
+          "text": "My role"
+        },
+        {
+          "id": "bp",
+          "type": "p",
+          "html": "I redesigned the core screens in Figma on Ferno's own tokens (overview, agent, chat, reports, heatmaps, analytics, sign in), then built them as a working prototype so the team could click through real states instead of reading specs."
+        },
+        {
+          "id": "bq",
+          "type": "live",
+          "url": "https://ferno-env.vercel.app",
+          "caption": "The prototype. Use the Data switch at the bottom to flip between filled, loading and empty."
+        },
+        {
+          "id": "br",
+          "type": "h",
+          "text": "Empty and loading are screens too"
+        },
+        {
+          "id": "bs",
+          "type": "p",
+          "html": "A new workspace has no data, and that's the first thing every new customer sees. Instead of a spinner and a blank card, the empty and loading states use a grid of small squares that fill in as data arrives, the same pixel motif as Ferno's mark. Waiting looks like progress."
+        },
+        {
+          "id": "bt",
+          "type": "todo",
+          "text": "Screen-record the loading state filling in → public/media/ferno-loading.mp4."
+        },
+        {
+          "id": "bu",
+          "type": "h",
+          "text": "Charts that change, rather than redraw"
+        },
+        {
+          "id": "bv",
+          "type": "p",
+          "html": "Switching a tab or a date range used to throw the chart away and draw a new one, so your eye lost its place. Now values travel: lines ease to their new shape over 650ms, numbers roll, labels morph, bars slide into their new order. You can see what moved, which is the whole point of the product."
+        },
+        {
+          "id": "bw",
+          "type": "pair",
+          "items": [
+            {
+              "src": "/media/ferno-analytics.png",
+              "alt": "Ferno analytics screen"
+            },
+            {
+              "src": "/media/ferno-agent.png",
+              "alt": "Ferno agent screen"
+            }
+          ],
+          "caption": "Analytics and the agent home."
+        },
+        {
+          "id": "bx",
+          "type": "h",
+          "text": "Prototype in code, not in Figma"
+        },
+        {
+          "id": "by",
+          "type": "p",
+          "html": "Charts, morphing states and empty data are exactly the things a Figma prototype fakes badly. So the prototype is a real app in a public repo with a changelog, and the team lifts pieces straight into the product."
+        },
+        {
+          "id": "bz",
+          "type": "media",
+          "media": {
+            "src": "/media/ferno-heatmaps.png",
+            "alt": "Ferno heatmaps screen",
+            "caption": "Heatmaps.",
+            "wide": true
+          }
+        },
+        {
+          "id": "b10",
+          "type": "h",
+          "text": "Where it stands"
+        },
+        {
+          "id": "b11",
+          "type": "p",
+          "html": "The prototype is live and the Ferno team is working from it."
+        },
+        {
+          "id": "b12",
+          "type": "todo",
+          "text": "Add what has actually shipped into Ferno from this, once you know."
+        }
+      ]
+    },
+    {
+      "slug": "turva",
+      "name": "Turva",
+      "oneLiner": "Report and verify incidents around you, in real time.",
+      "year": "2025",
+      "client": "",
+      "role": "UI & UX design",
+      "status": "Shipped",
+      "ready": true,
+      "cover": {
+        "src": "https://framerusercontent.com/images/4AGYaj02abA3WBqokNp86XLHxo.png?scale-down-to=1600",
+        "alt": "Turva homepage with a live map of nearby incidents"
+      },
+      "body": [
+        {
+          "id": "b13",
+          "type": "h",
+          "text": "Problem"
+        },
+        {
+          "id": "b14",
+          "type": "p",
+          "html": "During an emergency, the fastest way to stay safe is to know what's happening around you. News moves too slowly when seconds matter."
+        },
+        {
+          "id": "b15",
+          "type": "todo",
+          "text": "Tell a real story here. The moment or incident that made this matter, like Shater's restaurant QR codes."
+        },
+        {
+          "id": "b16",
+          "type": "p",
+          "html": "Turva is a crowd-sourced, real-time reporting platform where people can report incidents and verify each other's reports."
+        },
+        {
+          "id": "b17",
+          "type": "todo",
+          "text": "My role: who was the client/team, what exactly did you own, how long did it take?"
+        },
+        {
+          "id": "b18",
+          "type": "media",
+          "media": {
+            "src": "https://framerusercontent.com/images/GUYLk6apydTvaoTPDTSDsyF9jc.png?scale-down-to=1600",
+            "alt": "Turva incident page with a map and comments",
+            "caption": "An incident, where it is, and what people nearby are saying.",
+            "wide": true
+          }
+        },
+        {
+          "id": "b19",
+          "type": "h",
+          "text": "Less noise, more signal"
+        },
+        {
+          "id": "b1a",
+          "type": "p",
+          "html": "Anyone can flag a threat in a few taps. A live map shows what's happening nearby with colour-coded alerts that read at a glance, and notifications fire the moment something risky shows up in your area."
+        },
+        {
+          "id": "b1b",
+          "type": "p",
+          "html": "Speed was the easy part. Every report passes through community checks before it's treated as real, because a feed full of false alarms is worse than no feed at all."
+        },
+        {
+          "id": "b1c",
+          "type": "media",
+          "media": {
+            "src": "https://framerusercontent.com/images/WpQn0FdQX90ctDKTUBFR6S6KHAg.png?scale-down-to=1600",
+            "alt": "Colour-coded alerts on the Turva map",
+            "caption": "Colour-coded alerts on the live map."
+          }
+        },
+        {
+          "id": "b1d",
+          "type": "h",
+          "text": "Serious, yet approachable"
+        },
+        {
+          "id": "b1e",
+          "type": "p",
+          "html": "Turva shows up on bad days. The brand had to feel calm and credible without feeling cold."
+        },
+        {
+          "id": "b1f",
+          "type": "media",
+          "media": {
+            "src": "https://framerusercontent.com/images/wzvNM360rYxFt08l3lmbOIszk9E.png?scale-down-to=1600",
+            "alt": "Turva brand: Geist type and UltraViolet colour",
+            "caption": "Brand."
+          }
+        },
+        {
+          "id": "b1g",
+          "type": "todo",
+          "text": "A decision story: what did the first version get wrong, and what replaced it? (e.g. how verification worked before community checks)"
+        },
+        {
+          "id": "b1h",
+          "type": "h",
+          "text": "Where it stands"
+        },
+        {
+          "id": "b1i",
+          "type": "p",
+          "html": "Reliability beats speed, it turns out. That one idea shaped more of Turva than any single screen."
+        },
+        {
+          "id": "b1j",
+          "type": "media",
+          "media": {
+            "src": "https://framerusercontent.com/images/FbQmQ8icmaA7ItVpi90544YJMSE.png?scale-down-to=1600",
+            "alt": "Turva alert description with safety measures",
+            "caption": "What happened, and what to do about it."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "busa",
+      "name": "BUSA App",
+      "oneLiner": "Case study in progress.",
+      "year": "",
+      "client": "",
+      "role": "",
+      "status": "Writing",
+      "ready": false,
+      "cover": {
+        "src": "",
+        "alt": ""
+      },
+      "body": []
+    },
+    {
+      "slug": "ease",
+      "name": "Ease",
+      "oneLiner": "Inventory and sales for small businesses, so they stop overstocking and running out.",
+      "year": "2023",
+      "client": "Light Inc.",
+      "role": "UI & UX design",
+      "status": "Shipped",
+      "ready": true,
+      "cover": {
+        "src": "https://framerusercontent.com/images/NWiBLruxuGzoWyCgqycdEtU1Hbw.png?scale-down-to=1600",
+        "alt": "Ease shop homepage on mobile"
+      },
+      "body": [
+        {
+          "id": "b1k",
+          "type": "h",
+          "text": "Problem"
+        },
+        {
+          "id": "b1l",
+          "type": "p",
+          "html": "Small businesses lose money in two directions at once: shelves full of stock that won't move, and the stuff people actually want running out. Ease, from Light Inc., set out to fix both and help owners sell more."
+        },
+        {
+          "id": "b1m",
+          "type": "todo",
+          "text": "A real shop owner's story would carry this. Who did you talk to, and what were they doing before (notebooks? WhatsApp? memory?)"
+        },
+        {
+          "id": "b1n",
+          "type": "todo",
+          "text": "My role: team size, what you owned, timeline."
+        },
+        {
+          "id": "b1o",
+          "type": "media",
+          "media": {
+            "src": "https://framerusercontent.com/images/ZwEyN1907BYsX6iiJncuOkwBRiU.png?scale-down-to=1600",
+            "alt": "Ease inventory screen",
+            "caption": "Inventory.",
+            "wide": true
+          }
+        },
+        {
+          "id": "b1p",
+          "type": "media",
+          "media": {
+            "src": "https://framerusercontent.com/images/KszVsFvrtP6T9RsnmzujuR9SY.png?scale-down-to=1600",
+            "alt": "Ease features overview",
+            "caption": "What Ease does."
+          }
+        },
+        {
+          "id": "b1q",
+          "type": "todo",
+          "text": "One or two decisions: what changed between the first version and what shipped, and why."
+        },
+        {
+          "id": "b1r",
+          "type": "h",
+          "text": "Where it stands"
+        },
+        {
+          "id": "b1s",
+          "type": "media",
+          "media": {
+            "src": "https://framerusercontent.com/images/41I1niDy0SzM9eGfJe35EK1MKro.png?scale-down-to=1600",
+            "alt": "Ease for Delivery",
+            "caption": "Ease for Delivery, next."
+          }
+        },
+        {
+          "id": "b1t",
+          "type": "todo",
+          "text": "Is Ease live? Add the app link if so."
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "title": "ArchAI",
+      "line": "AI for urban planners. Designed in Figma, built in Framer.",
+      "year": "2025",
+      "href": "https://archai.framer.website",
+      "media": {
+        "src": "https://framerusercontent.com/assets/TogUWZ95nScXmnPowT1yuiyn9Q.mp4",
+        "alt": "ArchAI landing page",
+        "kind": "video"
+      }
+    },
+    {
+      "title": "Zice",
+      "line": "A command centre for creators: content calendar, brand deals, KPIs.",
+      "year": "2024",
+      "media": {
+        "src": "https://framerusercontent.com/images/RcH7ERwh6KMTCECcZQtmhUI5Rs.png?scale-down-to=1600",
+        "alt": "Zice dashboard"
+      }
+    },
+    {
+      "title": "Blackletter",
+      "line": "A folder that opens on hover. 3D transform practice in Framer.",
+      "year": "2025",
+      "href": "https://blackletter.framer.website",
+      "media": {
+        "src": "https://framerusercontent.com/assets/2RSO6FzWedtQHeArQoQFg6eA.mp4",
+        "alt": "Blackletter hover effect",
+        "kind": "video"
+      }
+    },
+    {
+      "title": "BuymeZobo",
+      "line": "Fans support creators on a platform that feels local.",
+      "year": "2024",
+      "media": {
+        "src": "https://framerusercontent.com/images/TRCQUhURhN20RSsSRSMzYsaFPIw.png?scale-down-to=1600",
+        "alt": "BuymeZobo overview"
+      }
+    },
+    {
+      "title": "Onyeakuko",
+      "line": "Redesign exploration: sports tracker and AI summaries.",
+      "year": "2025",
+      "media": {
+        "src": "https://framerusercontent.com/images/Ae7EzNtNgwMD0byVqloni7mV8.png?scale-down-to=1600",
+        "alt": "Onyeakuko redesign"
+      }
+    }
+  ],
+  "explorations": [
+    {
+      "title": "Charts that morph",
+      "line": "Tabs that tween instead of redraw, in Ferno.",
+      "year": "2026"
+    },
+    {
+      "title": "Pixel loader",
+      "line": "Squares that fill in as data arrives.",
+      "year": "2026"
+    },
+    {
+      "title": "A skeleton that comes alive",
+      "line": "TokenCraft's guided setup.",
+      "year": "2026"
+    },
+    {
+      "title": "Folder hover",
+      "line": "3D transforms in Framer.",
+      "year": "2025"
+    }
+  ],
+  "mentions": [
+    {
+      "title": "Pay4me",
+      "line": "Cross-border tuition payments for students. Landing page.",
+      "year": "2026"
+    }
+  ]
+}
